@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00100012026031000000001 /* CausalBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101012026031000000001 /* CausalBoardApp.swift */; };
+		B00100022026031000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101022026031000000001 /* ContentView.swift */; };
+		B00100032026031000000001 /* CausalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101032026031000000001 /* CausalLink.swift */; };
+		B00100042026031000000001 /* MarketNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101042026031000000001 /* MarketNode.swift */; };
+		B00100052026031000000001 /* NewsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101052026031000000001 /* NewsCell.swift */; };
+		B00100062026031000000001 /* BoardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101062026031000000001 /* BoardViewModel.swift */; };
+		B00100072026031000000001 /* CausalFlowLayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101072026031000000001 /* CausalFlowLayerView.swift */; };
+		B00100082026031000000001 /* ExplanationBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101082026031000000001 /* ExplanationBannerView.swift */; };
+		B00100092026031000000001 /* MarketBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101092026031000000001 /* MarketBarView.swift */; };
+		B001000A2026031000000001 /* MarketInfoSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010A2026031000000001 /* MarketInfoSheet.swift */; };
+		B001000B2026031000000001 /* NewsPressureFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010B2026031000000001 /* NewsPressureFieldView.swift */; };
+		B001000C2026031000000001 /* PointPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010C2026031000000001 /* PointPreferences.swift */; };
+		B001000D2026031000000001 /* MarketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010D2026031000000001 /* MarketService.swift */; };
+		B001000E2026031000000001 /* NewsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010E2026031000000001 /* NewsService.swift */; };
+		B001000F2026031000000001 /* SignalBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001010F2026031000000001 /* SignalBuilder.swift */; };
+		B00100102026031000000001 /* TimeRibbonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101112026031000000001 /* TimeRibbonView.swift */; };
+		B00100112026031000000001 /* NewsItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101122026031000000001 /* NewsItem.swift */; };
+		B00100122026031000000001 /* MarketSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101132026031000000001 /* MarketSnapshot.swift */; };
+		B00100132026031000000001 /* CategoryClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101142026031000000001 /* CategoryClassifier.swift */; };
+		B00100142026031000000001 /* ImportanceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101152026031000000001 /* ImportanceEngine.swift */; };
+		B00100152026031000000001 /* ExplanationBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00101162026031000000001 /* ExplanationBuilder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00101012026031000000001 /* CausalBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CausalBoardApp.swift; sourceTree = "<group>"; };
+		B00101022026031000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00101032026031000000001 /* CausalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CausalLink.swift; sourceTree = "<group>"; };
+		B00101042026031000000001 /* MarketNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketNode.swift; sourceTree = "<group>"; };
+		B00101052026031000000001 /* NewsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCell.swift; sourceTree = "<group>"; };
+		B00101062026031000000001 /* BoardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardViewModel.swift; sourceTree = "<group>"; };
+		B00101072026031000000001 /* CausalFlowLayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CausalFlowLayerView.swift; sourceTree = "<group>"; };
+		B00101082026031000000001 /* ExplanationBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplanationBannerView.swift; sourceTree = "<group>"; };
+		B00101092026031000000001 /* MarketBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketBarView.swift; sourceTree = "<group>"; };
+		B001010A2026031000000001 /* MarketInfoSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketInfoSheet.swift; sourceTree = "<group>"; };
+		B001010B2026031000000001 /* NewsPressureFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsPressureFieldView.swift; sourceTree = "<group>"; };
+		B001010C2026031000000001 /* PointPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointPreferences.swift; sourceTree = "<group>"; };
+		B001010D2026031000000001 /* MarketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketService.swift; sourceTree = "<group>"; };
+		B001010E2026031000000001 /* NewsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsService.swift; sourceTree = "<group>"; };
+		B001010F2026031000000001 /* SignalBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalBuilder.swift; sourceTree = "<group>"; };
+		B00101102026031000000001 /* ResonaCausalBoard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ResonaCausalBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00101112026031000000001 /* TimeRibbonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeRibbonView.swift; sourceTree = "<group>"; };
+		B00101122026031000000001 /* NewsItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsItem.swift; sourceTree = "<group>"; };
+		B00101132026031000000001 /* MarketSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketSnapshot.swift; sourceTree = "<group>"; };
+		B00101142026031000000001 /* CategoryClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryClassifier.swift; sourceTree = "<group>"; };
+		B00101152026031000000001 /* ImportanceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportanceEngine.swift; sourceTree = "<group>"; };
+		B00101162026031000000001 /* ExplanationBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplanationBuilder.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B00102012026031000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B00103012026031000000001 = {
+			isa = PBXGroup;
+			children = (
+				B00103022026031000000001 /* ResonaCausalBoard */,
+				B00103032026031000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B00103022026031000000001 /* ResonaCausalBoard */ = {
+			isa = PBXGroup;
+			children = (
+				B00101012026031000000001 /* CausalBoardApp.swift */,
+				B00101022026031000000001 /* ContentView.swift */,
+				B00103042026031000000001 /* Models */,
+				B00103052026031000000001 /* ViewModels */,
+				B00103062026031000000001 /* Views */,
+				B00103072026031000000001 /* Services */,
+			);
+			path = Sources/ResonaCausalBoard;
+			sourceTree = "<group>";
+		};
+		B00103032026031000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00101102026031000000001 /* ResonaCausalBoard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B00103042026031000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B00101032026031000000001 /* CausalLink.swift */,
+				B00101042026031000000001 /* MarketNode.swift */,
+				B00101052026031000000001 /* NewsCell.swift */,
+				B00101122026031000000001 /* NewsItem.swift */,
+				B00101132026031000000001 /* MarketSnapshot.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B00103052026031000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B00101062026031000000001 /* BoardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B00103062026031000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B00101072026031000000001 /* CausalFlowLayerView.swift */,
+				B00101082026031000000001 /* ExplanationBannerView.swift */,
+				B00101092026031000000001 /* MarketBarView.swift */,
+				B001010A2026031000000001 /* MarketInfoSheet.swift */,
+				B001010B2026031000000001 /* NewsPressureFieldView.swift */,
+				B001010C2026031000000001 /* PointPreferences.swift */,
+				B00101112026031000000001 /* TimeRibbonView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B00103072026031000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B001010D2026031000000001 /* MarketService.swift */,
+				B001010E2026031000000001 /* NewsService.swift */,
+				B001010F2026031000000001 /* SignalBuilder.swift */,
+				B00101142026031000000001 /* CategoryClassifier.swift */,
+				B00101152026031000000001 /* ImportanceEngine.swift */,
+				B00101162026031000000001 /* ExplanationBuilder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B00104012026031000000001 /* ResonaCausalBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00105022026031000000001 /* Build configuration list for PBXNativeTarget "ResonaCausalBoard" */;
+			buildPhases = (
+				B00106012026031000000001 /* Sources */,
+				B00102012026031000000001 /* Frameworks */,
+				B00106022026031000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ResonaCausalBoard;
+			productName = ResonaCausalBoard;
+			productReference = B00101102026031000000001 /* ResonaCausalBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B00107012026031000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B00104012026031000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B00105012026031000000001 /* Build configuration list for PBXProject "ResonaCausalBoard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B00103012026031000000001;
+			productRefGroup = B00103032026031000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B00104012026031000000001 /* ResonaCausalBoard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B00106022026031000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B00106012026031000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00100012026031000000001 /* CausalBoardApp.swift in Sources */,
+				B00100022026031000000001 /* ContentView.swift in Sources */,
+				B00100032026031000000001 /* CausalLink.swift in Sources */,
+				B00100042026031000000001 /* MarketNode.swift in Sources */,
+				B00100052026031000000001 /* NewsCell.swift in Sources */,
+				B00100062026031000000001 /* BoardViewModel.swift in Sources */,
+				B00100072026031000000001 /* CausalFlowLayerView.swift in Sources */,
+				B00100082026031000000001 /* ExplanationBannerView.swift in Sources */,
+				B00100092026031000000001 /* MarketBarView.swift in Sources */,
+				B001000A2026031000000001 /* MarketInfoSheet.swift in Sources */,
+				B001000B2026031000000001 /* NewsPressureFieldView.swift in Sources */,
+				B001000C2026031000000001 /* PointPreferences.swift in Sources */,
+				B001000D2026031000000001 /* MarketService.swift in Sources */,
+				B001000E2026031000000001 /* NewsService.swift in Sources */,
+				B001000F2026031000000001 /* SignalBuilder.swift in Sources */,
+				B00100102026031000000001 /* TimeRibbonView.swift in Sources */,
+				B00100112026031000000001 /* NewsItem.swift in Sources */,
+				B00100122026031000000001 /* MarketSnapshot.swift in Sources */,
+				B00100132026031000000001 /* CategoryClassifier.swift in Sources */,
+				B00100142026031000000001 /* ImportanceEngine.swift in Sources */,
+				B00100152026031000000001 /* ExplanationBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B00108012026031000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B00108022026031000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		B00109012026031000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_MARKET_SUMMARY_ENDPOINT = "https://resona-api.vercel.app/api/markets";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.resona.causal.board;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B00109022026031000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_MARKET_SUMMARY_ENDPOINT = "https://resona-api.vercel.app/api/markets";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.resona.causal.board;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B00105012026031000000001 /* Build configuration list for PBXProject "ResonaCausalBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00108012026031000000001 /* Debug */,
+				B00108022026031000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B00105022026031000000001 /* Build configuration list for PBXNativeTarget "ResonaCausalBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00109012026031000000001 /* Debug */,
+				B00109022026031000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B00107012026031000000001 /* Project object */;
+}
