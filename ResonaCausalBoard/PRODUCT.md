@@ -40,19 +40,41 @@ Secondary:
 - regional drill-down
 - future macro data extensions
 
+## Subscription Boundary
+
+The subscription boundary is fixed for now and should not be changed casually.
+
+### FREE
+- World Snapshot
+- World Status
+- Today's Signal
+- Today's Insight
+- Shock Radar
+- Causal Board (basic)
+
+### PRO (monthly)
+- Macro Insight
+- Theme Insight
+- Risk Insight
+- Capital Flow
+- Theme Ranking
+- Shock Detection
+- Causal Analysis
+
+This boundary should remain stable while the experience is refined.
+
 ## Free Product Role
 
 The free product must stand on its own as:
-"a fast way to understand today's world"
+"a fast way to understand today's world and markets"
 
 Free layer includes:
 - WORLD SNAPSHOT
 - WORLD STATUS
-- DAILY SIGNAL
-- GLOBAL TENSION
-- WORLD STORY
-- SHOCK DETECTOR (basic)
-- THEME PRESSURE MAP
+- TODAY'S SIGNAL
+- TODAY'S INSIGHT
+- SHOCK RADAR
+- CAUSAL BOARD (basic)
 - 4 MARKETS
 - core news
 - short free Insight
@@ -66,15 +88,17 @@ Free value:
 
 Premium should answer:
 - why markets are moving
-- what is driving them
-- what may happen next
+- where the pressure propagates
+- what risk comes next
 
 Premium pillars:
-- Driver Ranking
+- Macro Insight
+- Theme Insight
+- Risk Insight
+- Capital Flow
+- Theme Ranking
+- Shock Detection
 - Causal Analysis
-- Shock Detector Detail
-- Premium Insight
-- Macro Intelligence
 
 Premium value is not "more data".
 Premium value is "faster, deeper understanding for decision-making".
@@ -91,10 +115,10 @@ Role:
 It should not become the product's primary monetization hook.
 
 Primary premium hooks remain:
-- Driver Ranking
+- Theme Ranking
 - Causal Analysis
-- Shock Detail
-- Premium Insight
+- Shock Detection
+- Insight depth
 
 ## UI Hierarchy
 
@@ -109,8 +133,8 @@ Recommended hierarchy:
 - WORLD SNAPSHOT
 - WORLD STATUS
 - DAILY SIGNAL
-- GLOBAL TENSION
-- WORLD STORY
+- TODAY'S INSIGHT
+- SHOCK RADAR
 
 ### Market Summary
 - USDJPY
@@ -120,16 +144,19 @@ Recommended hierarchy:
 
 ### Main Structure
 - THEME PRESSURE MAP
-- Insight
+- CAUSAL BOARD (basic)
 - Company Layer
 - Market Layer
 - Timeline
 
 ### Premium Layer
-- Driver Ranking
+- Macro Insight
+- Theme Insight
+- Risk Insight
+- Capital Flow
+- Theme Ranking
 - Causal Analysis
-- Shock Detail
-- Premium Insight
+- Shock Detection
 
 ## Insight Strategy
 
@@ -174,10 +201,10 @@ News is the entry point, but structure understanding is the product.
 1. stabilize top-level world + market state
 2. refine THEME PRESSURE MAP as the hero
 3. finish free Insight
-4. add Driver Ranking
+4. add Theme Ranking
 5. add Causal Analysis
-6. add Shock Detail
-7. add Premium Insight
+6. add Shock Detection
+7. add Premium Insight depth
 8. keep International Macro View as a secondary drill-down
 
 ## Final Goal

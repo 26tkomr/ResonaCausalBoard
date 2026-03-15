@@ -58,6 +58,14 @@ final class BoardViewModel: ObservableObject {
     @Published private(set) var freeInsights: [InsightItem] = []
     @Published private(set) var premiumInsights: [InsightItem] = []
 
+    var debugFreshCount: Int {
+        marketSnapshots.filter { $0.currentValue > 0 && !$0.isStale }.count
+    }
+
+    var debugDelayedCount: Int {
+        marketSnapshots.filter { $0.currentValue > 0 && $0.isStale }.count
+    }
+
     private let newsService: NewsServiceProtocol
     private let marketService: MarketServiceProtocol
     private let mockNewsService: NewsServiceProtocol = MockNewsService()
@@ -164,6 +172,22 @@ final class BoardViewModel: ObservableObject {
         Task {
             await refreshMarkets(force: true)
         }
+    }
+
+    func driverRankingEntries(limit: Int = 3) -> [DriverRankingEntry] {
+        let ranked = driverScoresByCategory
+            .sorted(by: { $0.value > $1.value })
+            .prefix(limit)
+            .map { DriverRankingEntry(id: ThemeKind(category: $0.key), theme: ThemeKind(category: $0.key), score: $0.value) }
+
+        if !ranked.isEmpty {
+            return ranked
+        }
+
+        return themePressures
+            .sorted(by: { $0.value > $1.value })
+            .prefix(limit)
+            .map { DriverRankingEntry(id: $0.key, theme: $0.key, score: $0.value) }
     }
 
     func updateLayoutIfNeeded(fieldSize: CGSize) {
@@ -350,6 +374,8 @@ final class BoardViewModel: ObservableObject {
     private func resolveMarketStatus(from snapshots: [MarketSnapshot]) -> MarketsOverallStatus {
         let freshCount = snapshots.filter { $0.currentValue > 0 && !$0.isStale }.count
         let delayedCount = snapshots.filter { $0.currentValue > 0 && $0.isStale }.count
+        print("[MARKETS FRESH COUNT] \(freshCount)")
+        print("[MARKETS DELAYED COUNT] \(delayedCount)")
 
         if freshCount >= 2 {
             return .live
